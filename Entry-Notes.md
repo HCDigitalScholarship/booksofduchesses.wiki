@@ -1,0 +1,1 @@
+When entering a new Owner Location via the Owner model, the location will not show up on the map unless the pin on the map (next to Geom) is set in addition to the City and Date below.
