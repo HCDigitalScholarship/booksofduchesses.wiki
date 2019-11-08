@@ -1,9 +1,11 @@
-When entering a new Owner Location via the Owner model, the location will not show up on the map unless the pin on the map (next to Geom) is set in addition to the City and Date below.
+* **Owner Location** - When entering a new Owner Location via the Owner model, the location will not show up on the map unless the pin on the map (next to Geom) is set in addition to the City and Date below.
 
-When entering a text that has been translated, use the format of the following example:   
+* **Translations** - When entering a text that has been translated, use the format of the following example:   
 
 Title: Of Mannes Lyfe the Peregrynacioun (Skelton Trans.);
 Name Eng: The Pilgrimage of the Life of Man;
 Language: English;
 Author: Guillaume de Digulleville; 
 Translator: John Skelton 
+
+* **ESTC **- When entering a printed text include a link to the [English Short Title Catalog](http://estc.bl.uk/F/7GFBH57QX79IAD8QGFSI4GMV2MTXLLPCPR8TH2TETBP1VLM7V2-16543?func=file&file_name=find-b) if possible. NOTE: You must copy and paste the "Permalink" to the record  
