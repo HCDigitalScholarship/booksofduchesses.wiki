@@ -8,4 +8,4 @@ Language: English;
 Author: Guillaume de Digulleville; 
 Translator: John Skelton 
 
-* **ESTC **- When entering a printed text include a link to the [English Short Title Catalog](http://estc.bl.uk/F/7GFBH57QX79IAD8QGFSI4GMV2MTXLLPCPR8TH2TETBP1VLM7V2-16543?func=file&file_name=find-b) if possible. NOTE: You must copy and paste the "Permalink" to the record  
+* **ESTC**- When entering a printed text include a link to the [English Short Title Catalog](http://estc.bl.uk/F/7GFBH57QX79IAD8QGFSI4GMV2MTXLLPCPR8TH2TETBP1VLM7V2-16543?func=file&file_name=find-b) if possible. NOTE: You must copy and paste the "Permalink" to the record  
