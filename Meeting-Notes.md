@@ -1,6 +1,6 @@
 **Meeting - 11/13/19** - Andy, Freddie, Sarah, & Kappie
 Discussed the following topics:
-* Date Entry and Chronological ordering - Algorithm that Freddie wrote for dates can be adjusted to deal with how we enter dates as long as we adopt a consistent procedure - Kappie and Sarah to type up this procedure for "Data Entry" Wiki page - Freddie to look into chronological ordering of owner locations on owner pages and lists of owners on book pages
+* Date Entry and Chronological ordering - Algorithm that Freddie wrote for dates can be adjusted to deal with how we enter dates as long as we adopt a consistent procedure - Kappie and Sarah to type up this procedure on "Entry Notes" Wiki page - Freddie to look into chronological ordering of owner locations on owner pages and lists of owners on book pages
 * Location Entry - continue to drop a Geom pin AND enter place name, city, and country - make sure to do this within in the Owner Location model as well
 * Map Pop-Up Box - Freddie fixed this problem already! Pop up boxes show a limited number of hits and direct the user to see more via the browse feature at the bottom of the page
 * Sarah and Kappie to write up a brief user manual to be placed on the web page - for example - "if you are interested in finding specific texts be sure to tick the Book box" etc. 
