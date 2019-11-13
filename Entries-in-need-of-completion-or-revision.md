@@ -1,0 +1,32 @@
+**Books**
+ - BnF fr. 927: Add in all individual prayers
+ - NE 209 is Isabelle’s dedicatory copy of her _Passion Isabeau_, of which there are many extant copies. If one is actually hers, replace NE 209 with that one.
+
+**Owners**
+
+**Authors**
+ - Pierre Thomas
+ - John Somers
+ - Etienne des Arpentiz
+ - Guillaume Danicot basically empty
+ - John Fisher
+ - Helie de Boron
+ - Bernard of Clairvaux
+
+**Translators**
+ - Luce de Gast
+ - Grigoires
+ - Francois Quesnaye
+ - Pierre de Caillemesnil
+ - Antoine de Levis
+ - Francois Eximenes
+ - Cardinal Jean le Moine
+ - Victor of Capu
+ - Margaret Beaufort
+ - William Atkinson
+
+**Printers**
+
+**Scribes**
+
+**Texts**
