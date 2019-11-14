@@ -2,6 +2,7 @@
  - BnF fr. 927: Add in all individual prayers
  - NE 209 is Isabelle’s dedicatory copy of her _Passion Isabeau_, of which there are many extant copies. If one is actually hers, replace NE 209 with that one.
  - Chantilly MS 129 - replace No known owner with Pierre Crapillet d'Annoire
+ - Burney 275 - needs all texts entered, will require going through the digitized MS itself
 
 **Owners**
 
