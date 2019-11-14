@@ -5,6 +5,7 @@
  - Burney 275 - needs all texts entered, will require going through the digitized MS itself
 
 **Owners**
+ - Charlotte of Savoy's books from NE 82 - 96 (except 89) not properly affiliated with her
 
 **Authors**
  - Pierre Thomas
