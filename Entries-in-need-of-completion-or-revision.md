@@ -4,9 +4,10 @@
  - Chantilly MS 129 - replace No known owner with Pierre Crapillet d'Annoire
  - Burney 275 - needs all texts entered, will require going through the digitized MS itself
  - Need to add in KBR 9394-96, gift from Marie to JsP, waiting on Bousmanne vols 4 and 5 to arrive
+ - Verify date on NE 199
 
 **Owners**
- - Charlotte of Savoy's books from NE 82 - 96 (except 89) not properly affiliated with her
+ - Charlotte of Savoy's books from NE 90 - 96 not properly affiliated with her
 
 **Authors**
  - Pierre Thomas
