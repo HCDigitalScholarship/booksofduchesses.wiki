@@ -7,7 +7,6 @@
  - Verify date on NE 199
 
 **Owners**
- - Charlotte of Savoy's books from NE 90 - 96 not properly affiliated with her
 
 **Authors**
  - Pierre Thomas
