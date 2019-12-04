@@ -2,7 +2,7 @@ In order to properly sort ranges of dates provided in a few models, dates need t
 * Dates must have a dash separating the start and end dates: e.g. 1450-1350 (just one dash is fine, and will return the maximum range
 * Dates can have months and days: e.g. December 15 1450
 * If uncertain about a date, use ONE question mark: ?-1406 is good, ??-1456 is not good
-* Using ?? to signify uncertainty about where in a century is fine, but ??? and ? are not: 14??-1454 is good, 1???-1454 or 145? are not as of now. Use a singular question mark (?-1454) instead.
+* Using ?? to signify uncertainty about where in a century is fine, but ??? and ? are not: 14??-1454 is good, 1???-1454 or 145? are not as of now. Use a singular question mark (?-1454) or a c. (c. 1454-1456) instead.
 * (n.st.) should not be included (let me know if this is needed)
 * Using pre and post are fine
 * Using c. is fine (do we want to amend what c. returns?- namely to make it replace uses like 145?)
