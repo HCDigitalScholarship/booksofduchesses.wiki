@@ -5,6 +5,8 @@
  - Burney 275 - needs all texts entered, will require going through the digitized MS itself
  - Need to add in KBR 9394-96, gift from Marie to JsP, waiting on Bousmanne vols 4 and 5 to arrive
  - Verify date on NE 199
+ - BL Add. MS 33772 needs a biblio added
+ - BL Cotton MS Otho D II needs input of texts completed - 4 remaining
 
 **Owners**
 
