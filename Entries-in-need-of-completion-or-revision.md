@@ -7,6 +7,7 @@
  - Verify date on NE 199
  - BL Add. MS 33772 needs a biblio added
  - BL Cotton MS Otho D II needs input of texts completed - 4 remaining
+ - Oxford Hatton MS 73 doesn't have any owners but Margaret of Anjou associated with it at present.
 
 **Owners**
 
