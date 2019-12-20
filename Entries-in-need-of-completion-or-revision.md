@@ -8,6 +8,8 @@
  - BL Add. MS 33772 needs a biblio added
  - BL Cotton MS Otho D II needs input of texts completed - 4 remaining
  - Oxford Hatton MS 73 doesn't have any owners but Margaret of Anjou associated with it at present.
+ - Hatfield House Marquis of Salisbury Cecil Papers MS 270 has no biblio
+ - Huntington Library RB 62222 has no biblio
 
 **Owners**
 
