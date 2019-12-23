@@ -15,6 +15,7 @@
  - NE 153 is missing - deleted for doubling? accidentally skipped?
 
 **Owners**
+- Margaret of York - all of her books should be doublechecked as Michalove's article includes mistakes and incomplete references 
 
 **Authors**
  - Pierre Thomas
