@@ -13,7 +13,7 @@
  - NE 105 has no biblio
  - NE 107 has no biblio
  - NE 153 is missing - deleted for doubling? accidentally skipped?
- - NE 212 has been transformed into BnF fr. 1430; NE 212 can thus be re-used for someone else
+
 
 **Owners**
 - Margaret of York - all of her books should be doublechecked as Michalove's article includes mistakes and incomplete references 
