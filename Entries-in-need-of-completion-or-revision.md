@@ -20,6 +20,7 @@
 - Margaret of York - all of her books should be doublechecked as Michalove's article includes mistakes and incomplete references
 - Cecily Neville - Incomplete
 - Elizabeth of York - Incomplete
+- Cecily, Vicountess Welles - Incomplete
 
 **Authors**
  - Pierre Thomas
