@@ -21,6 +21,7 @@
 - Cecily Neville - Incomplete
 - Elizabeth of York - Incomplete
 - Cecily, Vicountess Welles - Incomplete
+- Katherine of Aragon - Incomplete
 
 **Authors**
  - Pierre Thomas
