@@ -17,7 +17,7 @@
  - Bodleian MS Bodley 264 has no owner
  - PML MS M 126 has no biblio
  - Beinecke MS 281 has no biblio
-
+ - NEP 22 might be a mis-identification of one work across two inventories, depending on whether there was an edition printed by September 1474...
 
 **Owners**
 - Margaret of York - all of her books should be doublechecked as Michalove's article includes mistakes and incomplete references
