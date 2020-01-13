@@ -52,3 +52,4 @@
 **Scribes**
 
 **Texts**
+ - Louise de la Tour d'Auvergne, lady of Couches is the patron of Adam et Eve - unclear whether Chalon-sur-Saone BM 34 was her copy, or if her text should be entered as an NE for now?
