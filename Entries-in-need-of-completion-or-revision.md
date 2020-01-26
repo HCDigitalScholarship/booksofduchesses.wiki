@@ -18,6 +18,7 @@
  - PML MS M 126 has no biblio
  - Beinecke MS 281 has no biblio
  - NEP 22 might be a mis-identification of one work across two inventories, depending on whether there was an edition printed by September 1474...
+- Unclear from Legare 2012 if the Vie de sainte Marie-Madeleine, currently NE 416, is actually still extant.
 
 **Owners**
 - Margaret of York - all of her books should be doublechecked as Michalove's article includes mistakes and incomplete references
