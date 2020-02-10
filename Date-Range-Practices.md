@@ -1,6 +1,6 @@
 In order to properly sort ranges of dates provided in a few models, dates need to entered in a certain way to get a desired result when searched for. Keep these practices in mind when entering new dates.
 * Dates must have a dash separating the start and end dates: e.g. 1450-1350 (just one dash is fine, and will return the maximum range
-* Dates can have months and days: e.g. December 15 1450
+* Dates can have months and days: e.g. 15 December 1450
 * If uncertain about a date, use ONE question mark: ?-1406 is good, ??-1456 is not good
 * Using ?? to signify uncertainty about where in a century is fine, but ? is not: 14??-1454 is good, 145? is not as of now. Use a c. (c. 1454-1456) instead (this could be amended).
 * (n.st.) should not be included (let me know if this is needed)
