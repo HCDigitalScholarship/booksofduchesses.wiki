@@ -1,5 +1,13 @@
 **Meeting - 2/10/20 - Andy, Freddie, Sarah & Kappie**
-* Freddie has written up a description in the Github Wiki for date entry best practices 
+* Freddie has written up a description in the Github Wiki for date entry best practices - worked through a few clarifications - Freddie to potentially add a display feature in the model that would tell the user what date range 14??-1464 would yield - Kappie and Sarah to write a note for the "about" section clarifying that all medieval dates have been converted into dates according to the modern system (dealing with the January-April-ish confusion)
+* Freddie is working on a Suggestions page - can be found at booksofduchesses.com/suggest - after discussion we decided that having a required email field and a "are you human" test would be sufficient for users to enter data - data will go directly into database but will be flagged as "un-reviewed" and will not show up on the front end until switched to "reviewed" - Could Freddie make it so that unreviewed entries show up at the top of the lists so that we see them easily and know to review them? - One other thing - can Text field be changed to a text entry rather than a selection from a list? - Users may be entering a new text or may be uncertain about which text matches their own
+* Some next steps for the project - 
+* Export Data option - since DH scholars are starting to use the project and we have enough data at this point we are ready to start making data available for export so that users can export and analyze data - Andy and Freddie had some ideas about how to set this up - API or CSV file
+* Family relationships - family trees might be tricky (how to represent 13 children say without tree getting tiny/messy?) but could certainly make it so that the relations display in order of generation - so mother, father, sister, brother, daughter, son etc. 
+* Play with Networks - if we export relationship data and import it into Palladio does it result in something useful? Might is become a page on the website? Could this be a classroom exercise 
+* Pedagogy - Sarah to talk with Andy about classroom exercises and scheduling a classroom visit for Chaucer, Shakespeare, or both 
+* Acknowledging student contributions - one way would be to add a field in the owner model and the book model for a contributor's name - another option would be to have a page listing contributors with a small paragraph next to each describing the specific contributions (maybe a paragraph written by the student) and linking to relevant pages - this could be useful for students building a portfolio for internships/fellowships/jobs
+* Writing Scripts to proofread data? Start to think of some things we might want to double-check - Example: are all date ranges logical? 1450-1456 ok but 1456-1450 not ok; Example: are any links broken?  
 
 
 
