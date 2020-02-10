@@ -1,3 +1,8 @@
+**Meeting - 2/10/20 - Andy, Freddie, Sarah & Kappie**
+* Freddie has written up a description in the Github Wiki for date entry best practices 
+
+
+
 **Meeting - 11/13/19** - Andy, Freddie, Sarah, & Kappie
 Discussed the following topics:
 * Date Entry and Chronological ordering - Algorithm that Freddie wrote for dates can be adjusted to deal with how we enter dates as long as we adopt a consistent procedure - Kappie and Sarah to type up this procedure on "Entry Notes" Wiki page - Freddie to look into chronological ordering of owner locations on owner pages and lists of owners on book pages
