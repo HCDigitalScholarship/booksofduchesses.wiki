@@ -4,9 +4,9 @@
 **Text Entry**
 - If not a translation be sure to select "None" for translator - otherwise translator will show up as "unknown"
 
-When entering a text that has been translated, use the format of the following example:   
+- When entering a text that has been translated, use the format of the following example:   
 
-Title: Of Mannes Lyfe the Peregrynacioun (Skelton Trans.);
+- Title: Of Mannes Lyfe the Peregrynacioun (Skelton Trans.);
 Name Eng: The Pilgrimage of the Life of Man;
 Language: English;
 Author: Guillaume de Digulleville; 
