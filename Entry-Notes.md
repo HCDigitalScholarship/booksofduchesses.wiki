@@ -1,7 +1,7 @@
-* **Owner Location** - When entering a new Owner Location via the Owner model, the location will not show up on the map unless the pin on the map (next to Geom) is set in addition to the City and Date below.
+* **Owner Location** 
+When entering a new Owner Location via the Owner model, the location will not show up on the map unless the pin on the map (next to Geom) is set in addition to the City and Date below.
 
 **Text Entry**
-
 If not a translation be sure to select "None" for translator - otherwise translator will show up as "unknown"
 
 When entering a text that has been translated, use the format of the following example:   
@@ -12,4 +12,11 @@ Language: English;
 Author: Guillaume de Digulleville; 
 Translator: John Skelton 
 
-* **ESTC**- When entering a printed text include a link to the [English Short Title Catalog](http://estc.bl.uk/F/7GFBH57QX79IAD8QGFSI4GMV2MTXLLPCPR8TH2TETBP1VLM7V2-16543?func=file&file_name=find-b) if possible. NOTE: You must copy and paste the "Permalink" to the record  
+* **ESTC** 
+When entering a printed text include a link to the [English Short Title Catalog](http://estc.bl.uk/F/7GFBH57QX79IAD8QGFSI4GMV2MTXLLPCPR8TH2TETBP1VLM7V2-16543?func=file&file_name=find-b) if possible. NOTE: You must copy and paste the "Permalink" to the record  
+
+**Date Owned**
+When entering an ownership event (Date Owned Model) be sure to add the event to both the book model and the owner model. This does not cross-populate 
+
+**Shelf marks**
+Avoid using the / character in shelf marks (or anywhere else in the data) as this results in error messages
