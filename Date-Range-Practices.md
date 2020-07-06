@@ -1,3 +1,4 @@
+## Note: these practices are now enforced in the admin
 In order to properly sort ranges of dates provided in a few models, dates need to entered in a certain way to get a desired result when searched for. Keep these practices in mind when entering new dates.
 * Dates must have a dash separating the start and end dates: e.g. 1450-1350 (just one dash is fine, and will return the maximum range
 * Dates can have months and days: e.g. 15 December 1450
