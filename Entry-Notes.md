@@ -18,6 +18,7 @@ Translator: John Skelton
 
 **Date Owned**
 - When entering an ownership event (Date Owned Model) be sure to add the event to both the book model and the owner model. This does not cross-populate 
+- BUT - when adding to owner model or book model be careful not to duplicate the date owned - i.e. do not create a new date owned - rather, select the existing date owned in the drop-down menu 
 
 **Shelf marks**
 - Avoid using the / character in shelf marks (or anywhere else in the data) as this results in error messages
