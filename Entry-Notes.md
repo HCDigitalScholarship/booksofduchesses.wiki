@@ -22,3 +22,6 @@ Translator: John Skelton
 
 **Shelf marks**
 - Avoid using the / character in shelf marks (or anywhere else in the data) as this results in error messages
+
+**When checking a Book**
+Check that owners and evidence type is correct but also check that the date owned is correct (some still have default evidence) 
