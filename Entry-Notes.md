@@ -25,3 +25,6 @@ Translator: John Skelton
 
 **When checking a Book**
 Check that owners and evidence type is correct but also check that the date owned is correct (some still have default evidence) 
+
+**If deleting/combining Owner profiles**
+Verify that that person is not listed as a relative of anyone else BEFORE deleting! If they are, delete those relationships first.
