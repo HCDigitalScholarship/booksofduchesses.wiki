@@ -1,3 +1,6 @@
+**Meeting - 2/24/2021 - Andy, Freddie, Sarah, & Kappie**
+
+
 **Meeting - 1/4/2021 - Andy, Sarah, & Kappie**
 * Bibliography Specificity - within the Book Model we are currently able to select a source from the Bibliography model but this does not allow us to specify a page number or item number and thus does not offer the user a precise citation - I suspect that the change needs to be made in the Book model? Maybe multiple bibliography fields in the book model with an associated space to type in page number or item number? 
 * Bibliography Tab on Homepage - basically a source list for the project drawn from the Bibliography model - Andy suggested that we could also introduce filters that would allow users to see associated data and determine things such as what were the most used sources for the project
