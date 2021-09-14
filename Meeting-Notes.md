@@ -8,7 +8,7 @@ Discussed Existing Issues (high priority) (labeled in Github as “Fall 2021”)
 
 Discussed goals for the Fall
 * Once the above issues are fixed we can turn to creating a stable version of the website - this would improve the speed, allow us to make some stylistic updates, and it would allow us to make the data accessible to users in an easily downloadable csv file (though Kappie requested that "Notes" from the backend not be included in the data dump)
-* When creating the new version of the website we can also add a "Data" tab to the website to that offers instructions for how the data can be downloaded and some suggested programs that users might be interested in inputting data into
+* When creating the new version of the website we can also add a "Data" tab to the website that offers instructions for how the data can be downloaded and some suggested programs that users might be interested in inputting data into
 * New version of the website could also include a “Woman Book Owner of the Month” that auto-displays on the homepage to ease users in  
 
 Scheduled next meeting for Friday October 22nd at 1pm EST    
