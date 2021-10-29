@@ -1,3 +1,26 @@
+**Meeting - 10/29/2021 - Andy, Sarah, & Kappie**
+
+Andy offered some context for why we want to shift to a new website platform
+* Currently he is trying to make DS projects more sustainable - make projects more accessible to new student workers and not totally dependent on one person - at the moment BoD is very complex with lots of plug-ins and many places where things can go wrong - it is also dependent on the server not crashing and needing to be rebooted - creating a static version of the site would simplify things - the Django interface for inputting data would stay the same with the exception of a new "Build" button which we would use when we wanted newly entered data to be added to the site
+
+Discussed Design features for new website platform
+* In general we like the way the current Books of Duchesses looks and works - since it was made bespoke for us it is very intuitive and does the things we want it to do - focusing on translating many of the features we like over to the new platform would be great
+* We would love there to be a navigation bar at the top when the site is on a computer and the "hamburger" menu when it is on a phone
+* We want a website that is relatively simple and clean - no unnecessary motion - motion makes it feel more like a retail website than a research website
+* Of the Bootstrap templates we like [Amoeba design](https://bootstrapmade.com/demo/Amoeba/) - it is clean and not too flashy - we like the idea of having the title of the project and basic about, Map, highlights, FAQ, Team, and Contact us on the main page but think that other features such as the Teach, Browse, Bibliography etc. might be better as separate pages 
+* We like many aspects of the Mapping Eastern Europe site - https://mappingeasterneurope.princeton.edu/
+* Andy and Caesar will start working on the new platform and let us know how it is going
+
+Ideas for grants
+* Andy suggested looking into a DARIAH-EU grant - https://www.dariah.eu/ - they would likely be interested in the project - Princeton recently joined Dariah so they might be interested as well - Andy is a co-PI on a project with someone at the Princeton Center for Digital Humanities
+* Kappie and Sarah to talk about the possibility of bringing on a 3rd collaborator who has permanent institutional affiliation and would thus allow us to access grants such as NEH grants
+* Sarah to talk with Rich about funding ideas and potential collaborators
+
+Other
+* Add a few clarifying details to the Submit a Book form- Example: asterix to explain what we mean by Shelfmark 
+* Add a feature that sends Booksofduchesses@gmail an email notification when a book is added 
+
+
 **Meeting - 9/14/2021** - Andy, Sarah, & Kappie
 
 Discussed Existing Issues (high priority) (labeled in Github as “Fall 2021”)
