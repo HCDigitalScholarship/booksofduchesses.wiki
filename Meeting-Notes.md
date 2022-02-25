@@ -1,3 +1,11 @@
+**Meeting - 2/25/2021 - Andy, Sarah, Kappie, Freddie, Caesar**
+
+* Since Sarah is likely to not be at Haverford next year we decided that it should be a top priority to shift the project to be independent of Haverford and owned by Kappie
+* Andy and Freddie worked with Kappie to set up a Digital Ocean account ($5 a month) and to add Andy as a user so that he can create accounts for Freddie and Caesar and they can begin the transfer process
+* Andy indicated that this can be an opportunity to make the transfer in a meaningful way - tidy things up, make sure things are unlikely to break, make sure systems are updated- an opportunity to create a tidy and updated version that can be transferred to a new home and which Kappie and Sarah will have full ownership of
+* Once this has happen we will set up some training sessions so that Kappie and Sarah know how to do things like restart the server 
+* Sarah and Kappie will also work to create full documentation for the project (after getting in touch with Laura Morreale to understand what this means)  
+
 **Meeting - 10/29/2021 - Andy, Sarah, & Kappie**
 
 Andy offered some context for why we want to shift to a new website platform
